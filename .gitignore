@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large data files — not tracked in git
+*.sql.gz
+czech_league.sql
+polish_league.sql
+catboost_info/
+
+# Temp files
+~$*
