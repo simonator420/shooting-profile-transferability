@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+catboost
+shap
+statsmodels
+mysql-connector-python
+umap-learn
